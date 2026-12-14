@@ -46,4 +46,4 @@ Since the core interface is a self-contained single-file web view, you can previ
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/](https://github.com/)<MdAquib444>/Strange-Flasher.git
+   git clone https://github.com/MdAquib444/Strange-Flasher.git
