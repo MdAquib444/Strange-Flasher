@@ -1,7 +1,5 @@
 # Strange Flasher
 
-![App Icon](app/src/main/res/mipmap-xxhdpi/ic_launcher.webp)
-
 An open-source Android application built to display short, high-visibility text messages across the screen so they can be read from a distance—ideal when speaking out loud is impractical, noisy, or out of reach.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -27,7 +25,7 @@ An open-source Android application built to display short, high-visibility text 
 
 ## 📱 App UI Screenshots
 
-| Synthwave Mode | Input Screen |
+| input screen | synthwave mode |
 | :---: | :---: |
 | ![Synthwave Screen](screenshots/screenshot1.png) | ![Input Screen](screenshots/screenshot2.png) |
 
