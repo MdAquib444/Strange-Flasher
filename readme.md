@@ -1,6 +1,6 @@
 # Strange Flasher
 
-![App Icon](app/src/main/res/mipmap-xxhdpi/ic_launcher.webp)
+**App Icon:** [`app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml`](app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml)
 
 An open-source Android application built to display short, high-visibility text messages across the screen so they can be read from a distance—ideal when speaking out loud is impractical, noisy, or out of reach.
 
